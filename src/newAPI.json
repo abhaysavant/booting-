@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "difficulty": "Medium",
+    "cookTime": "35 minutes",
+    "ingredients": ["Paneer", "Tomato puree", "Butter", "Cream", "Spices"],
+    "instructions": [
+      "Heat butter in a pan",
+      "Add tomato puree and spices",
+      "Cook until thick",
+      "Add paneer and cream",
+      "Simmer for 5 minutes"
+    ],
+    "calories": 420
+  },
+  {
+    "id": 2,
+    "name": "Chicken Biryani",
+    "cuisine": "Indian",
+    "difficulty": "Hard",
+    "cookTime": "60 minutes",
+    "ingredients": ["Chicken", "Basmati rice", "Onions", "Yogurt", "Spices"],
+    "instructions": [
+      "Marinate chicken",
+      "Cook rice separately",
+      "Layer rice and chicken",
+      "Dum cook for 20 minutes"
+    ],
+    "calories": 550
+  },
+  {
+    "id": 3,
+    "name": "Veg Fried Rice",
+    "cuisine": "Chinese",
+    "difficulty": "Easy",
+    "cookTime": "20 minutes",
+    "ingredients": ["Rice", "Carrot", "Capsicum", "Soy sauce", "Garlic"],
+    "instructions": [
+      "Heat oil and sauté garlic",
+      "Add vegetables",
+      "Add rice and sauces",
+      "Stir fry on high flame"
+    ],
+    "calories": 300
+  },
+  {
+    "id": 4,
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "cookTime": "30 minutes",
+    "ingredients": ["Pizza base", "Tomato sauce", "Mozzarella", "Basil"],
+    "instructions": [
+      "Spread sauce on base",
+      "Add cheese",
+      "Bake until golden",
+      "Garnish with basil"
+    ],
+    "calories": 480
+  },
+  {
+    "id": 5,
+    "name": "Pasta Alfredo",
+    "cuisine": "Italian",
+    "difficulty": "Easy",
+    "cookTime": "25 minutes",
+    "ingredients": ["Pasta", "Cream", "Garlic", "Butter", "Cheese"],
+    "instructions": [
+      "Boil pasta",
+      "Prepare cream sauce",
+      "Mix pasta with sauce",
+      "Serve hot"
+    ],
+    "calories": 460
+  },
+  {
+    "id": 6,
+    "name": "Grilled Chicken",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "cookTime": "40 minutes",
+    "ingredients": ["Chicken breast", "Olive oil", "Spices"],
+    "instructions": [
+      "Marinate chicken",
+      "Preheat grill",
+      "Grill until cooked"
+    ],
+    "calories": 350
+  },
+  {
+    "id": 7,
+    "name": "Caesar Salad",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "cookTime": "15 minutes",
+    "ingredients": ["Lettuce", "Croutons", "Parmesan", "Caesar dressing"],
+    "instructions": [
+      "Wash lettuce",
+      "Add dressing",
+      "Toss with croutons and cheese"
+    ],
+    "calories": 220
+  },
+  {
+    "id": 8,
+    "name": "Masala Dosa",
+    "cuisine": "South Indian",
+    "difficulty": "Medium",
+    "cookTime": "30 minutes",
+    "ingredients": ["Dosa batter", "Potato", "Onion", "Spices"],
+    "instructions": [
+      "Prepare potato masala",
+      "Spread batter on tawa",
+      "Add filling and fold"
+    ],
+    "calories": 280
+  },
+  {
+    "id": 9,
+    "name": "Tacos",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "cookTime": "20 minutes",
+    "ingredients": ["Taco shells", "Veg/Chicken filling", "Cheese", "Salsa"],
+    "instructions": [
+      "Prepare filling",
+      "Fill taco shells",
+      "Add cheese and salsa"
+    ],
+    "calories": 320
+  },
+  {
+    "id": 10,
+    "name": "Chocolate Brownie",
+    "cuisine": "Dessert",
+    "difficulty": "Easy",
+    "cookTime": "30 minutes",
+    "ingredients": ["Chocolate", "Flour", "Sugar", "Butter", "Eggs"],
+    "instructions": [
+      "Prepare batter",
+      "Pour into tray",
+      "Bake until set"
+    ],
+    "calories": 410
+  }
+]
